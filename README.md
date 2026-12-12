@@ -1,3 +1,5 @@
+![LockPost — open beta](lockpost-open-beta.png)
+
 # LockPost — open beta
 
 English · [Русский](README.ru.md)
@@ -9,9 +11,9 @@ English · [Русский](README.ru.md)
 > [release notes](../../releases).
 
 **LockPost** is an ADR and dubbing system. This is an **open beta**.
-It is free; you may share it as released (the
-unmodified installers, with the agreement inside). Please report every
-problem you find — see [Feedback](#feedback).
+You may share the beta as released (the unmodified installers, with the
+agreement inside). Please report every problem you find — see
+[Feedback](#feedback).
 
 ## What's in it
 
